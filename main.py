@@ -52,6 +52,7 @@ def init_db():
     conn.commit()
     conn.close()
 
+
 def save_score(name, score):
     conn = sqlite3.connect(DB_PATH)
     c = conn.cursor()
