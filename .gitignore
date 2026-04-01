@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Logs and databases
+*.log
+scores.db
+*.db
+*.sqlite3
+
+# PyInstaller
+#  Usually these files are created by PyInstaller
+dist/
+build/
+
+# C extensions
+*.so
+
+# Test / coverage
+.coverage
+.tox/
+.pytest_cache/
+
+# Others
+*.swp
+
+# NOTE: Large media files (images/sounds/fonts) can be tracked with Git LFS instead of ignoring them.
+# If you prefer to ignore them entirely, add patterns like:
+# PNG/
+# Effects/
+# Enemies/
+# Lasers/
+# Meteors/
+# Power-ups/
+
